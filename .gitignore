@@ -1,0 +1,11 @@
+# JetBrains IDEs
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python / Ambientes virtuais
+__pycache__/
+*.pyc
+.venv/
+venv/
