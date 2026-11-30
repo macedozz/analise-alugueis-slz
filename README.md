@@ -1,4 +1,5 @@
 # Análise do Mercado de Aluguéis Residenciais em São Luís (MA)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/macedozz/analise-alugueis-slz/blob/main/desafio02_imoveis_de_imoveis.ipynb)
 
 ## Integrantes
 
