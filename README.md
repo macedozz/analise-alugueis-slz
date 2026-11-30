@@ -20,4 +20,6 @@ A base original contém 328 registros e está em `dados/imoveis_aluguel.csv`. Ap
 
 ## Principais conclusões
 
-**Aceitação de pets.** Os 128 anúncios que aceitam pets tiveram aluguel médio de R$ 2.118,83, enquanto os 192 que não aceitam tiveram média de R$ 2.075,36. O teste t de Welch bilateral apresentou valor-p de 0,7447. Ao nível de significância de 5%, não encontramos evidência estatística de diferença entre as médias dos dois grupos. A comparação usa preços anunciados e não ajusta por bairro, metragem ou tipo de imóvel.
+- **Preços por bairro.** Ponta d’Areia liderou no aluguel mensal mediano (R$ 3.185,00) e no preço mediano por m² (R$ 45,59). A ordem mudou em outras posições. O Turu, por exemplo, ultrapassou a Cohab na comparação por m².
+- **Preços por tipo de imóvel.** As kitnets tiveram o maior preço mediano por m² (R$ 31,50) e o menor aluguel mensal mediano (R$ 965,00) entre os três tipos analisados.
+- **Aceitação de pets.** O teste t de Welch bilateral apresentou valor-p de 0,7447. Ao nível de significância de 5%, a amostra não apresentou evidência de diferença no aluguel médio entre anúncios que aceitam pets e os que não aceitam.
