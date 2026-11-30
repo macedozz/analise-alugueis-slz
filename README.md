@@ -4,7 +4,7 @@
 
 - Ana Patrícia Braga Garros
 - Samara Santos Viegas
-- Luis
+- Luis Carlos Teixeira Macedo
 
 ## Descrição do problema
 
